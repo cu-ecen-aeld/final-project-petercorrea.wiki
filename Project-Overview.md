@@ -35,7 +35,7 @@ We request X additional repositories for application Y and Z.
 # Group Overview
 TBD: Fill in this section for group projects, delete it for individual projects
 
-# Team project members:
+## Team project members:
 TBD: list members. List high level role in the project for each member
 
 # Schedule Page
